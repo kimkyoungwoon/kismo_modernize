@@ -1,0 +1,17 @@
+{
+ "id": "H05",
+ "keep": "결과가 없으면 «No results found», 검색어가 비어 있으면 «You didn't search for anything!» 이 나온다",
+ "quirk": "공백만 넣은 검색어(q=%20)는 서버 오류(500)가 난다 — DB 검색이 빈 질의를 처리하지 못한다",
+ "checks": {
+  "없는 검색어 상태": 200,
+  "없는 검색어 본문 글": "Search results No results found",
+  "없는 검색어 탭 제목": "Wagtail demo bakery",
+  "검색어 없음 상태": 200,
+  "검색어 없음 본문 글": "Search results You didn’t search for anything!",
+  "검색어 없음 탭 제목": "Wagtail demo bakery",
+  "빈 검색어 상태": 200,
+  "빈 검색어 본문 글": "Search results You didn’t search for anything!",
+  "빈 검색어 탭 제목": "Wagtail demo bakery",
+  "공백 검색어 상태": 500
+ }
+}

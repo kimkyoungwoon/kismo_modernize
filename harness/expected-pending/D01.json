@@ -1,0 +1,23 @@
+{
+ "id": "D01",
+ "keep": "글 목록의 순서가 그대로이다(발행일 최신순)",
+ "quirk": null,
+ "checks": {
+  "글 제목 순서": [
+   "The Great Icelandic Baking Show",
+   "Desserts with Benefits",
+   "Bread and Circuses",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Tracking Wild Yeast"
+  ],
+  "글 링크 순서": [
+   "/blog/icelandic-baking/",
+   "/blog/desserts-benefits/",
+   "/blog/bread-circuses/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/",
+   "/blog/wild-yeast/"
+  ]
+ }
+}

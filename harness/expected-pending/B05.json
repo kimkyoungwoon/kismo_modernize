@@ -1,0 +1,47 @@
+{
+ "id": "B05",
+ "keep": "홈 본문(StreamField)이 있으면 나온다",
+ "quirk": null,
+ "checks": {
+  "마지막 블로그 카드": "Desserts with Benefits",
+  "마지막 카드 뒤의 글": "",
+  "본문 안의 링크": [
+   [
+    "Learn more about Wagtail",
+    "/about/"
+   ],
+   [
+    "staple food",
+    "https://en.wikipedia.org/wiki/Staple_food"
+   ],
+   [
+    "dough",
+    "https://en.wikipedia.org/wiki/Dough"
+   ],
+   [
+    "flour",
+    "https://en.wikipedia.org/wiki/Flour"
+   ],
+   [
+    "water",
+    "https://en.wikipedia.org/wiki/Water"
+   ],
+   [
+    "baking",
+    "https://en.wikipedia.org/wiki/Baking"
+   ],
+   [
+    "agriculture",
+    "https://en.wikipedia.org/wiki/Agriculture#History"
+   ],
+   [
+    "leavened",
+    "https://en.wikipedia.org/wiki/Leaven"
+   ],
+   [
+    "sourdough",
+    "https://en.wikipedia.org/wiki/Sourdough"
+   ]
+  ]
+ }
+}

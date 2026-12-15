@@ -1,0 +1,374 @@
+{
+ "id": "J06",
+ "keep": "detail_url · html_url 의 호스트 · 경로가 바뀌지 않는다",
+ "quirk": null,
+ "checks": {
+  "주소 조각": {
+   "60": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/60/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/"
+    ]
+   },
+   "3": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/3/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/"
+    ]
+   },
+   "34": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/34/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/anadama-bread/"
+    ]
+   },
+   "35": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/35/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/anpan/"
+    ]
+   },
+   "36": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/36/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/appam-hoppers/"
+    ]
+   },
+   "37": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/37/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/arepa/"
+    ]
+   },
+   "39": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/39/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/bagel/"
+    ]
+   },
+   "40": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/40/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/baguette-french-stick-french-bread/"
+    ]
+   },
+   "42": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/42/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/bammy/"
+    ]
+   },
+   "49": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/49/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/bazin/"
+    ]
+   },
+   "53": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/53/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/bhakri/"
+    ]
+   },
+   "57": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/57/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/black-bread/"
+    ]
+   },
+   "59": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/59/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/breads/bolani/"
+    ]
+   },
+   "63": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/63/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/locations/"
+    ]
+   },
+   "64": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/64/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/locations/new-york/"
+    ]
+   },
+   "65": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/65/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/locations/reykjavik/"
+    ]
+   },
+   "66": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/66/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/locations/london/"
+    ]
+   },
+   "67": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/67/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/locations/wellington/"
+    ]
+   },
+   "78": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/78/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/locations/hofn/"
+    ]
+   },
+   "79": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/79/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/locations/akranes/"
+    ]
+   },
+   "61": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/61/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/blog/"
+    ]
+   },
+   "62": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/62/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/blog/wild-yeast/"
+    ]
+   },
+   "68": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/68/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/blog/bread-circuses/"
+    ]
+   },
+   "72": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/72/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/blog/icelandic-baking/"
+    ]
+   },
+   "73": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/73/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/blog/joy-baking-soda/"
+    ]
+   },
+   "74": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/74/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/blog/sliced-bread/"
+    ]
+   },
+   "77": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/77/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/blog/desserts-benefits/"
+    ]
+   },
+   "70": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/70/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/gallery/"
+    ]
+   },
+   "69": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/69/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/contact-us/"
+    ]
+   },
+   "76": {
+    "detail_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/api/v2/pages/76/"
+    ],
+    "html_url": [
+     "http",
+     "127.0.0.1:8000",
+     "/about/"
+    ]
+   }
+  },
+  "이미지 detail_url 조각": [
+   "127.0.0.1:8000",
+   "/api/v2/images/8/"
+  ],
+  "host 헤더가 다를 때 detail_url": "http://127.0.0.1:8000/api/v2/pages/60/"
+ }
+}

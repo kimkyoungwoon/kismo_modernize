@@ -1,0 +1,81 @@
+{
+ "id": "I01",
+ "keep": "폼 화면에 설정된 필드가 모두 나오고 CSRF 토큰이 포함된다",
+ "quirk": null,
+ "checks": {
+  "폼": {
+   "form": [
+    {
+     "action": "/contact-us/",
+     "method": "post",
+     "role": "form"
+    }
+   ],
+   "fields": [
+    {
+     "name": "subject",
+     "type": "text",
+     "value": null
+    },
+    {
+     "name": "your_name",
+     "type": "text",
+     "value": null
+    },
+    {
+     "name": "your_email",
+     "type": "email",
+     "value": "you@example.com"
+    },
+    {
+     "name": null,
+     "type": "submit",
+     "value": null
+    }
+   ],
+   "csrf": true,
+   "selects": [
+    {
+     "tag": "select",
+     "name": "purpose",
+     "options": [
+      {
+       "value": "Comment",
+       "selected": false,
+       "text": "Comment"
+      },
+      {
+       "value": "Question",
+       "selected": false,
+       "text": "Question"
+      },
+      {
+       "value": "Feedback",
+       "selected": false,
+       "text": "Feedback"
+      }
+     ]
+    },
+    {
+     "tag": "textarea",
+     "name": "body",
+     "options": []
+    }
+   ]
+  },
+  "라벨": [
+   "Subject",
+   "Your Name",
+   "Your Email",
+   "Purpose",
+   "Body"
+  ],
+  "본문 글": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What's on your mind?",
+  "제목 줄": [
+   [
+    "h1",
+    "Contact Us"
+   ]
+  ]
+ }
+}

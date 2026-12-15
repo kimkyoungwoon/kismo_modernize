@@ -1,0 +1,135 @@
+{
+ "id": "I02",
+ "keep": "필수값을 비우고 보내면 오류 문구가 나오고 입력한 값은 유지된다",
+ "quirk": "오류 문구는 «subject» 칸 것만 화면에 나온다(템플릿이 form.subject.errors 만 그린다). 다른 칸을 비우면 오류 문구 없이 다시 보인다",
+ "checks": {
+  "제목 비움 상태": 200,
+  "제목 비움 오류 문구": "This field is required.",
+  "제목 비움 남은 값": [
+   [
+    "subject",
+    null
+   ],
+   [
+    "your_name",
+    "Tester Kim"
+   ],
+   [
+    "your_email",
+    "tester@example.com"
+   ],
+   [
+    null,
+    null
+   ]
+  ],
+  "제목 비움 본문 글": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. This field is required. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * Nice bread. What's on your mind?",
+  "이름 비움 상태": 200,
+  "이름 비움 오류 문구": "",
+  "이름 비움 남은 값": [
+   [
+    "subject",
+    "Hello bakery"
+   ],
+   [
+    "your_name",
+    null
+   ],
+   [
+    "your_email",
+    "tester@example.com"
+   ],
+   [
+    null,
+    null
+   ]
+  ],
+  "이름 비움 본문 글": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * Nice bread. What's on your mind?",
+  "메일 형식 틀림 상태": 200,
+  "메일 형식 틀림 오류 문구": "",
+  "메일 형식 틀림 남은 값": [
+   [
+    "subject",
+    "Hello bakery"
+   ],
+   [
+    "your_name",
+    "Tester Kim"
+   ],
+   [
+    "your_email",
+    "not-an-email"
+   ],
+   [
+    null,
+    null
+   ]
+  ],
+  "메일 형식 틀림 본문 글": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * Nice bread. What's on your mind?",
+  "목적 고르지 않음 상태": 200,
+  "목적 고르지 않음 오류 문구": "",
+  "목적 고르지 않음 남은 값": [
+   [
+    "subject",
+    "Hello bakery"
+   ],
+   [
+    "your_name",
+    "Tester Kim"
+   ],
+   [
+    "your_email",
+    "tester@example.com"
+   ],
+   [
+    null,
+    null
+   ]
+  ],
+  "목적 고르지 않음 본문 글": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * Nice bread. What's on your mind?",
+  "본문 비움 상태": 200,
+  "본문 비움 오류 문구": "",
+  "본문 비움 남은 값": [
+   [
+    "subject",
+    "Hello bakery"
+   ],
+   [
+    "your_name",
+    "Tester Kim"
+   ],
+   [
+    "your_email",
+    "tester@example.com"
+   ],
+   [
+    null,
+    null
+   ]
+  ],
+  "본문 비움 본문 글": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What's on your mind?",
+  "모두 비움 상태": 200,
+  "모두 비움 오류 문구": "This field is required.",
+  "모두 비움 남은 값": [
+   [
+    "subject",
+    null
+   ],
+   [
+    "your_name",
+    null
+   ],
+   [
+    "your_email",
+    null
+   ],
+   [
+    null,
+    null
+   ]
+  ],
+  "모두 비움 본문 글": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. This field is required. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What's on your mind?",
+  "오류일 때 저장 수 변화": 0,
+  "오류일 때 메일 수": 0
+ }
+}

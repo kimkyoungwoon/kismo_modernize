@@ -1,0 +1,336 @@
+{
+ "id": "E02",
+ "keep": "빵 상세에 원산지, 종류, 재료 목록, 이미지, 소개, 본문이 나온다. 값이 없으면 해당 항목은 숨겨진다",
+ "quirk": null,
+ "checks": {
+  "/breads/bolani/ 제목 줄": [
+   [
+    "h1",
+    "Bolani"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/bolani/ 본문 글": "Bolani Perakai is made for special occasions like birthday parties, engagement parties or holidays. Origin Afghanistan Type Flatbread",
+  "/breads/bolani/ 이미지": [
+   [
+    "500",
+    "375",
+    "Afghan Bolani"
+   ],
+   [
+    "500",
+    "375",
+    "Afghan Bolani"
+   ]
+  ],
+  "/breads/black-bread/ 제목 줄": [
+   [
+    "h1",
+    "Black bread"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/black-bread/ 본문 글": "Black bread Rye bread is a type of bread made with various proportions of flour from rye grain Origin Scandinavia Type Rye bread",
+  "/breads/black-bread/ 이미지": [
+   [
+    "500",
+    "322",
+    "Rye Bread"
+   ],
+   [
+    "500",
+    "322",
+    "Rye Bread"
+   ]
+  ],
+  "/breads/bhakri/ 제목 줄": [
+   [
+    "h1",
+    "Bhakri"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/bhakri/ 본문 글": "Bhakri Bhakri is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat. Origin India Pakistan Type Unleavened Flatbread",
+  "/breads/bhakri/ 이미지": [
+   [
+    "500",
+    "375",
+    "Bhakri"
+   ],
+   [
+    "500",
+    "375",
+    "Bhakri"
+   ]
+  ],
+  "/breads/bazin/ 제목 줄": [
+   [
+    "h1",
+    "Bazin"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/bazin/ 본문 글": "Bazin When consumed, bazin may be \"crumpled and eaten with the fingers.\" Origin Libya Type Unleavened bread",
+  "/breads/bazin/ 이미지": [
+   [
+    "500",
+    "375",
+    "Bazin"
+   ],
+   [
+    "500",
+    "375",
+    "Bazin"
+   ]
+  ],
+  "/breads/bammy/ 제목 줄": [
+   [
+    "h1",
+    "Bammy"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/bammy/ 본문 글": "Bammy Bammies, like wheat bread and tortillas, are served at any meal or consumed as a snack. Origin Jamaica Type Flatbread",
+  "/breads/bammy/ 이미지": [
+   [
+    "500",
+    "449",
+    "Bammies"
+   ],
+   [
+    "500",
+    "449",
+    "Bammies"
+   ]
+  ],
+  "/breads/baguette-french-stick-french-bread/ 제목 줄": [
+   [
+    "h1",
+    "Baguette"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/baguette-french-stick-french-bread/ 본문 글": "Baguette A baguette has a diameter of about 5 or 6 centimetres and a usual length of about 65 centimetres (26 in), although a baguette can be up to a metre (39 in) long. Origin France Type Yeast bread",
+  "/breads/baguette-french-stick-french-bread/ 이미지": [
+   [
+    "500",
+    "242",
+    "Baguette"
+   ],
+   [
+    "500",
+    "242",
+    "Baguette"
+   ]
+  ],
+  "/breads/bagel/ 제목 줄": [
+   [
+    "h1",
+    "Bagel"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/bagel/ 본문 글": "Bagel Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century. Origin Polish/Ashkenazi Jewish Type Yeast bread",
+  "/breads/bagel/ 이미지": [
+   [
+    "500",
+    "432",
+    "Bagel"
+   ],
+   [
+    "500",
+    "432",
+    "Bagel"
+   ]
+  ],
+  "/breads/arepa/ 제목 줄": [
+   [
+    "h1",
+    "Arepa"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/arepa/ 본문 글": "Arepa Arepa is a type of food made of ground maize dough or cooked flour prominent in the cuisine of Colombia and Venezuela. Origin South America (Northern) Type Cornbread",
+  "/breads/arepa/ 이미지": [
+   [
+    "500",
+    "375",
+    "Arepa"
+   ],
+   [
+    "500",
+    "375",
+    "Arepa"
+   ]
+  ],
+  "/breads/appam-hoppers/ 제목 줄": [
+   [
+    "h1",
+    "Appam"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/appam-hoppers/ 본문 글": "Appam Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner. Origin India (Kerala) Sri Lanka Type Varies widely",
+  "/breads/appam-hoppers/ 이미지": [
+   [
+    "500",
+    "225",
+    "Appam"
+   ],
+   [
+    "500",
+    "225",
+    "Appam"
+   ]
+  ],
+  "/breads/anpan/ 제목 줄": [
+   [
+    "h1",
+    "Anpan"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/anpan/ 본문 글": "Anpan Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class. Origin Japan Type Sweet bun",
+  "/breads/anpan/ 이미지": [
+   [
+    "500",
+    "400",
+    "Bunanpankatori"
+   ],
+   [
+    "500",
+    "400",
+    "Bunanpankatori"
+   ]
+  ],
+  "/breads/anadama-bread/ 제목 줄": [
+   [
+    "h1",
+    "Anadama"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ]
+  ],
+  "/breads/anadama-bread/ 본문 글": "Anadama It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters. Origin United States (New England) Type Yeast bread",
+  "/breads/anadama-bread/ 이미지": [
+   [
+    "500",
+    "333",
+    "Anadama_bread"
+   ],
+   [
+    "500",
+    "333",
+    "Anadama_bread"
+   ]
+  ],
+  "값 Full bread 본문 글": "Full bread has everything Origin Egypt Type Flatbread Ingredients Flour Water",
+  "값 Full bread 제목 줄": [
+   [
+    "h1",
+    "Full bread"
+   ],
+   [
+    "h4",
+    "Origin"
+   ],
+   [
+    "h4",
+    "Type"
+   ],
+   [
+    "h4",
+    "Ingredients"
+   ]
+  ],
+  "값 Bare bread 본문 글": "Bare bread",
+  "값 Bare bread 제목 줄": [
+   [
+    "h1",
+    "Bare bread"
+   ]
+  ],
+  "목록의 값 있는/없는 빵": [
+   [
+    "Bare bread",
+    "/breads/bare-bread/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "id": "E01",
+ "keep": "빵 목록은 최초 발행일 최신순이고 12개씩 페이지가 나뉜다. 잘못된 ?page= 는 오류 없이 처리된다",
+ "quirk": "쪽 이동 링크가 ?page=&page=N 모양이고, 쪽 표시는 빵이 둘 이상이면 항상 나온다(쪽 수가 아니라 빵 수로 센다)",
+ "checks": {
+  "예제 데이터 빵 순서": [
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan",
+   "Anadama"
+  ],
+  "예제 데이터 쪽 표시": [],
+  "예제 데이터 쪽 표시 글": "pe Yeast bread previous 1 (current) next",
+  "13개일 때 (없음) 빵 순서": [
+   "Zed bread 1",
+   "Zed bread 0",
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan"
+  ],
+  "13개일 때 (없음) 쪽 링크": [
+   [
+    "previous",
+    null
+   ],
+   [
+    "2",
+    "?page=&page=2"
+   ],
+   [
+    "next",
+    "?page=2"
+   ]
+  ],
+  "13개일 때 (없음) 쪽 글": "npan Origin Japan Type Sweet bun previous 1 (current) 2 next",
+  "13개일 때 ?page=1 빵 순서": [
+   "Zed bread 1",
+   "Zed bread 0",
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan"
+  ],
+  "13개일 때 ?page=1 쪽 링크": [
+   [
+    "previous",
+    null
+   ],
+   [
+    "2",
+    "?page=&page=2"
+   ],
+   [
+    "next",
+    "?page=2"
+   ]
+  ],
+  "13개일 때 ?page=1 쪽 글": "npan Origin Japan Type Sweet bun previous 1 (current) 2 next",
+  "13개일 때 ?page=2 빵 순서": [
+   "Anadama"
+  ],
+  "13개일 때 ?page=2 쪽 링크": [
+   [
+    "previous",
+    "?page=1"
+   ],
+   [
+    "1",
+    "?page=&page=1"
+   ],
+   [
+    "next",
+    null
+   ]
+  ],
+  "13개일 때 ?page=2 쪽 글": "s (New England) Type Yeast bread previous 1 2 (current) next",
+  "13개일 때 ?page=abc 빵 순서": [
+   "Zed bread 1",
+   "Zed bread 0",
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan"
+  ],
+  "13개일 때 ?page=abc 쪽 링크": [
+   [
+    "previous",
+    null
+   ],
+   [
+    "2",
+    "?page=&page=2"
+   ],
+   [
+    "next",
+    "?page=2"
+   ]
+  ],
+  "13개일 때 ?page=abc 쪽 글": "npan Origin Japan Type Sweet bun previous 1 (current) 2 next",
+  "13개일 때 ?page=99 빵 순서": [
+   "Anadama"
+  ],
+  "13개일 때 ?page=99 쪽 링크": [
+   [
+    "previous",
+    "?page=1"
+   ],
+   [
+    "1",
+    "?page=&page=1"
+   ],
+   [
+    "next",
+    null
+   ]
+  ],
+  "13개일 때 ?page=99 쪽 글": "s (New England) Type Yeast bread previous 1 2 (current) next",
+  "13개일 때 ?page=0 빵 순서": [
+   "Anadama"
+  ],
+  "13개일 때 ?page=0 쪽 링크": [
+   [
+    "previous",
+    "?page=1"
+   ],
+   [
+    "1",
+    "?page=&page=1"
+   ],
+   [
+    "next",
+    null
+   ]
+  ],
+  "13개일 때 ?page=0 쪽 글": "s (New England) Type Yeast bread previous 1 2 (current) next",
+  "13개일 때 ?page=-1 빵 순서": [
+   "Anadama"
+  ],
+  "13개일 때 ?page=-1 쪽 링크": [
+   [
+    "previous",
+    "?page=1"
+   ],
+   [
+    "1",
+    "?page=&page=1"
+   ],
+   [
+    "next",
+    null
+   ]
+  ],
+  "13개일 때 ?page=-1 쪽 글": "s (New England) Type Yeast bread previous 1 2 (current) next",
+  "13개일 때 ?page= 빵 순서": [
+   "Zed bread 1",
+   "Zed bread 0",
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan"
+  ],
+  "13개일 때 ?page= 쪽 링크": [
+   [
+    "previous",
+    null
+   ],
+   [
+    "2",
+    "?page=&page=2"
+   ],
+   [
+    "next",
+    "?page=2"
+   ]
+  ],
+  "13개일 때 ?page= 쪽 글": "npan Origin Japan Type Sweet bun previous 1 (current) 2 next"
+ }
+}

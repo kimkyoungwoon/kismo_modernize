@@ -1,0 +1,251 @@
+{
+ "id": "D04",
+ "keep": "태그를 누르면 /blog/tags/<태그>/ 로 가서 해당 태그의 글만 남고 «Viewing all blog posts by <태그>» 가 나온다",
+ "quirk": "태그 화면에는 페이지(page)가 넘어가지 않아 제목 · 소개 · 태그 목록이 비어 있다",
+ "checks": {
+  "baking 링크 상태(끝 슬래시 없는 주소)": [
+   301,
+   "/blog/tags/baking/"
+  ],
+  "baking 글 링크 순서": [
+   "/blog/sliced-bread/"
+  ],
+  "baking 글 카드": [
+   [
+    "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+    "/blog/sliced-bread/"
+   ]
+  ],
+  "baking 본문 글 앞부분": "Viewing all blog posts by baking The Greatest Thing Since Sliced Bread Sandwich bread (also referred",
+  "baking 탭 제목": "Wagtail demo bakery",
+  "baking 제목 줄": [
+   [
+    "h1",
+    ""
+   ],
+   [
+    "h2",
+    "The Greatest Thing Since Sliced Bread"
+   ]
+  ],
+  "baking 태그 링크 수": 0,
+  "dessert 링크 상태(끝 슬래시 없는 주소)": [
+   301,
+   "/blog/tags/dessert/"
+  ],
+  "dessert 글 링크 순서": [
+   "/blog/desserts-benefits/"
+  ],
+  "dessert 글 카드": [
+   [
+    "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+    "/blog/desserts-benefits/"
+   ]
+  ],
+  "dessert 본문 글 앞부분": "Viewing all blog posts by dessert Desserts with Benefits A Boston cream pie is a yellow butter cake ",
+  "dessert 탭 제목": "Wagtail demo bakery",
+  "dessert 제목 줄": [
+   [
+    "h1",
+    ""
+   ],
+   [
+    "h2",
+    "Desserts with Benefits"
+   ]
+  ],
+  "dessert 태그 링크 수": 0,
+  "fermentation 링크 상태(끝 슬래시 없는 주소)": [
+   301,
+   "/blog/tags/fermentation/"
+  ],
+  "fermentation 글 링크 순서": [
+   "/blog/wild-yeast/",
+   "/blog/icelandic-baking/"
+  ],
+  "fermentation 글 카드": [
+   [
+    "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+    "/blog/icelandic-baking/"
+   ]
+  ],
+  "fermentation 본문 글 앞부분": "Viewing all blog posts by fermentation Tracking Wild Yeast Yeasts, with their single-celled growth h",
+  "fermentation 탭 제목": "Wagtail demo bakery",
+  "fermentation 제목 줄": [
+   [
+    "h1",
+    ""
+   ],
+   [
+    "h2",
+    "Tracking Wild Yeast"
+   ],
+   [
+    "h2",
+    "The Great Icelandic Baking Show"
+   ]
+  ],
+  "fermentation 태그 링크 수": 0,
+  "fire 링크 상태(끝 슬래시 없는 주소)": [
+   301,
+   "/blog/tags/fire/"
+  ],
+  "fire 글 링크 순서": [
+   "/blog/bread-circuses/"
+  ],
+  "fire 글 카드": [
+   [
+    "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+    "/blog/bread-circuses/"
+   ]
+  ],
+  "fire 본문 글 앞부분": "Viewing all blog posts by fire Bread and Circuses Baking is a method of cooking food that uses prolo",
+  "fire 탭 제목": "Wagtail demo bakery",
+  "fire 제목 줄": [
+   [
+    "h1",
+    ""
+   ],
+   [
+    "h2",
+    "Bread and Circuses"
+   ]
+  ],
+  "fire 태그 링크 수": 0,
+  "grain 링크 상태(끝 슬래시 없는 주소)": [
+   301,
+   "/blog/tags/grain/"
+  ],
+  "grain 글 링크 순서": [
+   "/blog/icelandic-baking/",
+   "/blog/joy-baking-soda/"
+  ],
+  "grain 글 카드": [
+   [
+    "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "/blog/joy-baking-soda/"
+   ]
+  ],
+  "grain 본문 글 앞부분": "Viewing all blog posts by grain The Great Icelandic Baking Show Nordic bread culture has existed in ",
+  "grain 탭 제목": "Wagtail demo bakery",
+  "grain 제목 줄": [
+   [
+    "h1",
+    ""
+   ],
+   [
+    "h2",
+    "The Great Icelandic Baking Show"
+   ],
+   [
+    "h2",
+    "The Joy of (Baking) Soda"
+   ]
+  ],
+  "grain 태그 링크 수": 0,
+  "sandwich 링크 상태(끝 슬래시 없는 주소)": [
+   301,
+   "/blog/tags/sandwich/"
+  ],
+  "sandwich 글 링크 순서": [
+   "/blog/sliced-bread/"
+  ],
+  "sandwich 글 카드": [
+   [
+    "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+    "/blog/sliced-bread/"
+   ]
+  ],
+  "sandwich 본문 글 앞부분": "Viewing all blog posts by sandwich The Greatest Thing Since Sliced Bread Sandwich bread (also referr",
+  "sandwich 탭 제목": "Wagtail demo bakery",
+  "sandwich 제목 줄": [
+   [
+    "h1",
+    ""
+   ],
+   [
+    "h2",
+    "The Greatest Thing Since Sliced Bread"
+   ]
+  ],
+  "sandwich 태그 링크 수": 0,
+  "soda 링크 상태(끝 슬래시 없는 주소)": [
+   301,
+   "/blog/tags/soda/"
+  ],
+  "soda 글 링크 순서": [
+   "/blog/joy-baking-soda/"
+  ],
+  "soda 글 카드": [
+   [
+    "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "/blog/joy-baking-soda/"
+   ]
+  ],
+  "soda 본문 글 앞부분": "Viewing all blog posts by soda The Joy of (Baking) Soda During the early years of European settlemen",
+  "soda 탭 제목": "Wagtail demo bakery",
+  "soda 제목 줄": [
+   [
+    "h1",
+    ""
+   ],
+   [
+    "h2",
+    "The Joy of (Baking) Soda"
+   ]
+  ],
+  "soda 태그 링크 수": 0,
+  "yeast 링크 상태(끝 슬래시 없는 주소)": [
+   301,
+   "/blog/tags/yeast/"
+  ],
+  "yeast 글 링크 순서": [
+   "/blog/wild-yeast/",
+   "/blog/bread-circuses/",
+   "/blog/joy-baking-soda/"
+  ],
+  "yeast 글 카드": [
+   [
+    "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "/blog/joy-baking-soda/"
+   ]
+  ],
+  "yeast 본문 글 앞부분": "Viewing all blog posts by yeast Tracking Wild Yeast Yeasts, with their single-celled growth habit, c",
+  "yeast 탭 제목": "Wagtail demo bakery",
+  "yeast 제목 줄": [
+   [
+    "h1",
+    ""
+   ],
+   [
+    "h2",
+    "Tracking Wild Yeast"
+   ],
+   [
+    "h2",
+    "Bread and Circuses"
+   ],
+   [
+    "h2",
+    "The Joy of (Baking) Soda"
+   ]
+  ],
+  "yeast 태그 링크 수": 0
+ }
+}

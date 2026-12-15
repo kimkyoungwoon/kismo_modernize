@@ -1,0 +1,637 @@
+{
+ "id": "K01",
+ "keep": "페이지 트리(제목 · 슬러그 · 경로 · 공개 상태 · 발행일)와 본문 블록이 그대로 있다",
+ "quirk": null,
+ "checks": {
+  "페이지 수": 31,
+  "종류별 수": {
+   "base.formpage": 1,
+   "base.gallerypage": 1,
+   "base.homepage": 1,
+   "base.standardpage": 1,
+   "blog.blogindexpage": 1,
+   "blog.blogpage": 6,
+   "breads.breadpage": 11,
+   "breads.breadsindexpage": 1,
+   "locations.locationpage": 6,
+   "locations.locationsindexpage": 1,
+   "wagtailcore.page": 1
+  },
+  "페이지 행(id · 제목 · 슬러그 · 경로 · 깊이 · 공개 · 메뉴 · url_path · 종류 · 최초 발행 · 본문)": [
+   [
+    1,
+    "Root",
+    "root",
+    "0001",
+    1,
+    true,
+    false,
+    "/",
+    "wagtailcore.page",
+    null,
+    null
+   ],
+   [
+    60,
+    "Welcome to the Wagtail Bakery!",
+    "home",
+    "00010002",
+    2,
+    true,
+    false,
+    "/home/",
+    "base.homepage",
+    "2019-02-10T16:24:31.388000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p><b>Bread</b> is a <a href=\"https://en.wikipedia.org/wiki/Staple_food\">staple food</a> prepared from a <a href=\"https://en.wikipedia.org/wiki/Dough\">dough</a> of <a href=\"https://en.wikipedia.org/wiki/Flour\">flour</a> and <a href=\"https://en.wikipedia.org/wiki/Water\">water</a>, usually by <a href=\"https://en.wikipedia.org/wiki/Baking\">baking</a>. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of <a href=\"https://en.wikipedia.org/wiki/Agriculture#History\">agriculture</a>.</p><p>Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be <a href=\"https://en.wikipedia.org/wiki/Leaven\">leavened</a> by processes such as reliance on naturally occurring <a href=\"https://en.wikipedia.org/wiki/Sourdough\">sourdough</a> microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.</p>"
+     }
+    ]
+   ],
+   [
+    3,
+    "Breads",
+    "breads",
+    "000100020001",
+    3,
+    true,
+    true,
+    "/home/breads/",
+    "breads.breadsindexpage",
+    "2019-02-10T11:34:11.560000+00:00",
+    null
+   ],
+   [
+    34,
+    "Anadama",
+    "anadama-bread",
+    "0001000200010003",
+    4,
+    true,
+    false,
+    "/home/breads/anadama-bread/",
+    "breads.breadpage",
+    "2019-02-10T13:00:21.882000+00:00",
+    []
+   ],
+   [
+    35,
+    "Anpan",
+    "anpan",
+    "0001000200010004",
+    4,
+    true,
+    false,
+    "/home/breads/anpan/",
+    "breads.breadpage",
+    "2019-02-10T13:00:21.931000+00:00",
+    []
+   ],
+   [
+    36,
+    "Appam",
+    "appam-hoppers",
+    "0001000200010005",
+    4,
+    true,
+    false,
+    "/home/breads/appam-hoppers/",
+    "breads.breadpage",
+    "2019-02-10T13:00:21.980000+00:00",
+    []
+   ],
+   [
+    37,
+    "Arepa",
+    "arepa",
+    "0001000200010006",
+    4,
+    true,
+    false,
+    "/home/breads/arepa/",
+    "breads.breadpage",
+    "2019-02-10T13:00:22.029000+00:00",
+    []
+   ],
+   [
+    39,
+    "Bagel",
+    "bagel",
+    "0001000200010008",
+    4,
+    true,
+    false,
+    "/home/breads/bagel/",
+    "breads.breadpage",
+    "2019-02-10T13:00:22.127000+00:00",
+    []
+   ],
+   [
+    40,
+    "Baguette",
+    "baguette-french-stick-french-bread",
+    "0001000200010009",
+    4,
+    true,
+    false,
+    "/home/breads/baguette-french-stick-french-bread/",
+    "breads.breadpage",
+    "2019-02-10T13:00:22.180000+00:00",
+    []
+   ],
+   [
+    42,
+    "Bammy",
+    "bammy",
+    "000100020001000B",
+    4,
+    true,
+    false,
+    "/home/breads/bammy/",
+    "breads.breadpage",
+    "2019-02-10T13:00:22.274000+00:00",
+    []
+   ],
+   [
+    49,
+    "Bazin",
+    "bazin",
+    "000100020001000I",
+    4,
+    true,
+    false,
+    "/home/breads/bazin/",
+    "breads.breadpage",
+    "2019-02-10T13:00:22.655000+00:00",
+    []
+   ],
+   [
+    53,
+    "Bhakri",
+    "bhakri",
+    "000100020001000M",
+    4,
+    true,
+    false,
+    "/home/breads/bhakri/",
+    "breads.breadpage",
+    "2019-02-10T13:00:22.866000+00:00",
+    []
+   ],
+   [
+    57,
+    "Black bread",
+    "black-bread",
+    "000100020001000Q",
+    4,
+    true,
+    false,
+    "/home/breads/black-bread/",
+    "breads.breadpage",
+    "2019-02-10T13:00:23.065000+00:00",
+    []
+   ],
+   [
+    59,
+    "Bolani",
+    "bolani",
+    "000100020001000S",
+    4,
+    true,
+    false,
+    "/home/breads/bolani/",
+    "breads.breadpage",
+    "2019-02-10T13:00:23.169000+00:00",
+    []
+   ],
+   [
+    63,
+    "Locations",
+    "locations",
+    "000100020003",
+    3,
+    true,
+    true,
+    "/home/locations/",
+    "locations.locationsindexpage",
+    "2019-02-10T16:39:04.527000+00:00",
+    null
+   ],
+   [
+    64,
+    "Hof",
+    "new-york",
+    "0001000200030001",
+    4,
+    true,
+    false,
+    "/home/locations/new-york/",
+    "locations.locationpage",
+    "2019-02-10T16:39:55.909000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p><br/></p><p>Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake.</p>"
+     },
+     {
+      "type": "heading_block",
+      "value": {
+       "heading_text": "Never say no to more",
+       "size": "h3"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert.</p><p>Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes.</p>"
+     }
+    ]
+   ],
+   [
+    65,
+    "Reykjavik",
+    "reykjavik",
+    "0001000200030002",
+    4,
+    true,
+    false,
+    "/home/locations/reykjavik/",
+    "locations.locationpage",
+    "2019-02-11T23:10:22.386000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p><br/></p><p>Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.</p><p>Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.</p><p></p>"
+     }
+    ]
+   ],
+   [
+    66,
+    "Vik",
+    "london",
+    "0001000200030003",
+    4,
+    true,
+    false,
+    "/home/locations/london/",
+    "locations.locationpage",
+    "2019-02-11T23:13:20.488000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p><br/></p><p>Cupcake ipsum dolor sit. Amet cake bear claw cheesecake marshmallow donut topping. Bonbon tootsie roll tiramisu dragée. Sweet macaroon gummies tootsie roll toffee cupcake jujubes gingerbread. Chocolate bar cupcake danish muffin donut cookie soufflé carrot cake. Cake cake macaroon muffin sesame snaps marzipan apple pie cheesecake.</p>"
+     },
+     {
+      "type": "heading_block",
+      "value": {
+       "heading_text": "Now with sugar",
+       "size": "h3"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>Chocolate caramels cupcake jelly beans icing gummi bears fruitcake gingerbread. Cupcake dragée tootsie roll cheesecake chocolate. Jelly lemon drops lemon drops chocolate. Sesame snaps chocolate bar cheesecake tiramisu gummi bears sweet sesame snaps wafer. Pie cake macaroon sugar plum toffee icing. Bonbon sweet roll cupcake sesame snaps toffee candy fruitcake.</p><p>Cupcake cupcake soufflé jelly beans chocolate cake lemon drops. Dessert chocolate bar cotton candy. Pastry icing oat cake wafer. Marshmallow topping gummies cotton candy cake gingerbread. Donut macaroon carrot cake. Pie candy canes cupcake powder marzipan. Sweet oat cake jelly beans apple pie ice cream. Brownie caramels chupa chups marzipan. Biscuit biscuit croissant fruitcake pastry pastry.</p>"
+     }
+    ]
+   ],
+   [
+    67,
+    "Selfoss",
+    "wellington",
+    "0001000200030004",
+    4,
+    true,
+    false,
+    "/home/locations/wellington/",
+    "locations.locationpage",
+    "2019-02-11T23:15:58.149000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p>Jelly-o marzipan fruitcake. Candy marshmallow candy canes macaroon marshmallow marshmallow sesame snaps. Cookie croissant wafer jelly beans. Bonbon sesame snaps danish chocolate bar. Pudding marzipan tootsie roll lollipop sesame snaps soufflé fruitcake. Tootsie roll jujubes cookie chocolate topping cupcake. Pudding cake gummies chupa chups jelly beans gingerbread sesame snaps gummi bears gummies. Chocolate chupa chups jelly candy canes carrot cake croissant ice cream. Bonbon sugar plum jelly beans cake tiramisu. Carrot cake gummies carrot cake macaroon wafer cake cupcake.</p><p>Jelly-o candy canes macaroon chocolate cake cheesecake cake lollipop cookie. Halvah candy topping sugar plum topping sesame snaps cotton candy topping. Sesame snaps brownie chocolate cake. Lemon drops sweet roll cookie dragée chocolate bar sugar plum jelly-o. Liquorice toffee jujubes chocolate cake cheesecake biscuit. Marshmallow chocolate bar oat cake wafer soufflé brownie fruitcake. Oat cake icing cheesecake liquorice caramels.</p>"
+     },
+     {
+      "type": "heading_block",
+      "value": {
+       "heading_text": "An awesome heading",
+       "size": "h3"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>Brownie marzipan marshmallow tart pudding carrot cake. Cheesecake jelly beans gingerbread lollipop. Marshmallow tiramisu jelly beans apple pie gingerbread candy bonbon carrot cake. Pastry candy gummies danish pudding topping. Tart jelly-o chocolate wafer pastry brownie chocolate bar oat cake. Cookie sugar plum liquorice jelly beans. Sweet jujubes candy canes sweet chocolate chocolate cookie chocolate cookie. Cookie pudding toffee tart.</p>"
+     }
+    ]
+   ],
+   [
+    78,
+    "Höfn",
+    "hofn",
+    "0001000200030005",
+    4,
+    true,
+    false,
+    "/home/locations/hofn/",
+    "locations.locationpage",
+    "2019-02-11T23:10:22.386000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p><br/></p><p>Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.</p><p>Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.</p><p></p>"
+     }
+    ]
+   ],
+   [
+    79,
+    "Akranes",
+    "akranes",
+    "0001000200030006",
+    4,
+    true,
+    false,
+    "/home/locations/akranes/",
+    "locations.locationpage",
+    "2019-02-11T23:10:22.386000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p><br/></p><p>Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.</p><p>Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.</p><p></p>"
+     }
+    ]
+   ],
+   [
+    61,
+    "Blog",
+    "blog",
+    "000100020004",
+    3,
+    true,
+    true,
+    "/home/blog/",
+    "blog.blogindexpage",
+    "2019-02-10T16:25:47.179000+00:00",
+    null
+   ],
+   [
+    62,
+    "Tracking Wild Yeast",
+    "wild-yeast",
+    "0001000200040001",
+    4,
+    true,
+    false,
+    "/home/blog/wild-yeast/",
+    "blog.blogpage",
+    "2019-02-10T16:26:58.040000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p>Yeasts are eukaryotic, single-celled microorganisms classified as members of the fungus kingdom. The yeast lineage[which?] originated hundreds of millions of years ago, and 1,500 species are currently identified.[1][2][3] They are estimated to constitute 1% of all described fungal species.[4] Yeasts are unicellular organisms which evolved from multicellular ancestors,[5] with some species having the ability to develop multicellular characteristics by forming strings of connected budding cells known as pseudohyphae or false hyphae.[6] Yeast sizes vary greatly, depending on species and environment, typically measuring 3–4 µm in diameter, although some yeasts can grow to 40 µm in size.[7] Most yeasts reproduce asexually by mitosis, and many do so by the asymmetric division process known as budding.</p><h3>Contrast with Molds</h3><p>Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\").<br/></p><p>By fermentation, the yeast species Saccharomyces cerevisiae converts carbohydrates to carbon dioxide and alcohols – for thousands of years the carbon dioxide has been used in baking and the alcohol in alcoholic beverages.[8] It is also a centrally important model organism in modern cell biology research, and is one of the most thoroughly researched eukaryotic microorganisms. Researchers have used it to gather information about the biology of the eukaryotic cell and ultimately human biology.[9] Other species of yeasts, such as Candida albicans, are opportunistic pathogens and can cause infections in humans. Yeasts have recently been used to generate electricity in microbial fuel cells,[10] and produce ethanol for the biofuel industry.<br/></p><p>Yeasts do not form a single taxonomic or phylogenetic grouping. The term \"yeast\" is often taken as a synonym for Saccharomyces cerevisiae,[11] but the phylogenetic diversity of yeasts is shown by their placement in two separate phyla: the Ascomycota and the Basidiomycota. The budding yeasts (\"true yeasts\") are classified in the order Saccharomycetales,[12] within the phylum Ascomycota.<br/></p>"
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 39,
+       "attribution": "Creative Commons",
+       "caption": "Raised Yummy"
+      }
+     }
+    ]
+   ],
+   [
+    68,
+    "Bread and Circuses",
+    "bread-circuses",
+    "0001000200040002",
+    4,
+    true,
+    false,
+    "/home/blog/bread-circuses/",
+    "blog.blogpage",
+    "2019-02-15T07:42:52.978000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p>Heat is <b>gradually</b> transferred \"from the surface of cakes, cookies, and breads to their centre. As heat travels through it transforms batters and doughs into baked goods with a firm dry crust and a softer centre\".[2] Baking can be combined with grilling to produce a hybrid barbecue variant by using both methods simultaneously, or one after the other. Baking is related to barbecuing because the concept of the masonry oven is similar to that of a smoke pit.</p>"
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 24,
+       "attribution": "Creative Commons",
+       "caption": "Soda Bread"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>Because of historical social and familial roles, <a href=\"https://en.wikipedia.org/wiki/Baking\">baking</a> has traditionally been performed at home by women for domestic consumption and by men in bakeries and restaurants for local consumption. When production was industrialized, baking was automated by machines in large factories. The art of baking remains a fundamental skill and is important for nutrition, as baked goods, especially breads, are a common but important food, both from an economic and cultural point of view. A person who prepares baked goods as a profession is called a baker.</p>"
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 12,
+       "attribution": "",
+       "caption": ""
+      }
+     }
+    ]
+   ],
+   [
+    72,
+    "The Great Icelandic Baking Show",
+    "icelandic-baking",
+    "0001000200040003",
+    4,
+    true,
+    false,
+    "/home/blog/icelandic-baking/",
+    "blog.blogpage",
+    "2019-02-21T08:07:11.832000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p>Four grain types dominated in the Nordic countries: barley and rye are the oldest; wheat and oats are more recent. During the Iron Age (500 AD – 1050 AD), rye became the most commonly used grain, followed by barley and oats. Rye was also the most commonly used grain for bread up until the beginning of the 20th century. Today, older grain types such as emmer and spelt are once again being cultivated and new bread types are being developed from these grains.</p><p>Archaeological finds in Denmark indicate use of the two triticum (wheat) species, emmer and einkorn, during the Mesolithic Period (8900 BC – 3900 BC). There is no direct evidence of bread-making, but cereals have been crushed, cooked and served as porridge since at least 4,200 BC. During the Neolithic Period (3900 BC – 1800 BC), when agriculture was introduced, barley seems to have taken over to some extent, and ceramic plates apparently used for baking are found. Moulded cereals, with water added to make a dough and baked or fried in the shape of bread, are known as burial gifts in Iron Age graves (200 AD onwards) in the Mälardalen area of central Sweden. However, it is not certain that this bread was eaten; it could just have been a burial gift. During the Bronze Age (1800 BC – 500 AD), oats and the triticum species spelt seem to have been the most commonly used grains, and we see the first real ovens, probably used for baking small loaves and perhaps the first bread (probably around 400 AD).</p><p><br/></p>"
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 42,
+       "attribution": "Creative Commons",
+       "caption": "Baking Soda"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>Scandinavian soldiers in Roman times apparently learned baking techniques when working as mercenaries in the Roman army (200–400 AD). They subsequently took the technique home with them to show that they had been employed in high status work on the continent[citation needed]. Early Christian traditions promoted an interest in bread. Culturally, German traditions have influenced most of the bread types in the Nordic countries. In the eastern part of Finland, there is a cultural link to Russia and Slavic bread traditions.</p><p>In the Nordic countries, bread was the main part of a meal until the late 18th century. Four different bread regions can be found in the Nordic area in the late 19th century. In the south, soft rye bread dominated. Further north came crisp bread, usually baked with rye, then thin and crispy barley bread. In the far north, soft barley loaves dominated. During the 19th century, potatoes began to become the centrepiece of meals and bread was put aside as an extra source of carbohydrates in a meal. Bread still retained its key function for breakfast, as the open sandwich is a starter for most Nordic people today and potatoes are used as a centrepiece in lunches and dinners.</p>"
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 14,
+       "attribution": "Creative Commons",
+       "caption": "Fresh baked"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>A history of Nordic bread from around 1000 AD and some contemporary types and bread innovations is presented below. Countries are presented in alphabetic order (Denmark, Finland, Iceland, Norway and Sweden). The names of the bread types are mostly given in both the contemporary national language and in English.</p>"
+     }
+    ]
+   ],
+   [
+    73,
+    "The Joy of (Baking) Soda",
+    "joy-baking-soda",
+    "0001000200040004",
+    4,
+    true,
+    false,
+    "/home/blog/joy-baking-soda/",
+    "blog.blogpage",
+    "2019-02-21T08:12:04.176000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p>Since it has long been known and is widely used, the salt has many related names such as baking soda, bread soda, cooking soda, and bicarbonate of soda. In colloquial usage, the names sodium bicarbonate and bicarbonate of soda are often truncated. Forms such as sodium bicarb, bicarb soda, bicarbonate, bicarb, or even bica are common. The word saleratus, from Latin <i>sal æratus</i> meaning \"aerated salt\", was widely used in the 19th century for both sodium bicarbonate and potassium bicarbonate.</p>"
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 15,
+       "attribution": "Creative Commons",
+       "caption": "Fresh baked"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>The prefix, bi, in bicarbonate comes from an outdated naming system and is based on the observation that there is twice as much carbonate (CO3) per sodium in <a href=\"https://en.wikipedia.org/wiki/Sodium_bicarbonate\">sodium bicarbonate</a> (NaHCO3) as there is carbonate per sodium in sodium carbonate (Na2CO3) and other carbonates. The modern way of analyzing the situation based on the exact chemical composition (which was unknown when the name sodium bicarbonate was coined) says this the other way around: there is half as much sodium in NaHCO3 as in Na2CO3 (Na versus Na2).</p>"
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 37,
+       "attribution": "Creative Commons",
+       "caption": "Cornucopia of Breads"
+      }
+     }
+    ]
+   ],
+   [
+    74,
+    "The Greatest Thing Since Sliced Bread",
+    "sliced-bread",
+    "0001000200040005",
+    4,
+    true,
+    false,
+    "/home/blog/sliced-bread/",
+    "blog.blogpage",
+    "2019-02-21T08:17:21.604000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p>Sandwich breads are produced in many varieties, such as white, whole wheat, sourdough, rye, multigrain and others. Sandwich bread may be formulated to slice easily,[8] cleanly or uniformly, and may have a fine crumb (the soft, inner part of bread) and a light texture.[4] Sandwich bread may be designed to have a balanced proportion of crumb and crust, whereby the bread holds and supports fillings in place and reduces drips and messiness. <a href=\"https://en.wikipedia.org/wiki/Sandwich_bread\">Some may be designed</a> to not become crumbly, hardened, dried or have too squishy a texture.</p>"
+     },
+     {
+      "type": "block_quote",
+      "value": {
+       "attribute_name": "Jim Davis",
+       "text": "Vegetables are a must on a diet. I suggest carrot cake, zucchini bread, and pumpkin pie."
+      }
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 35,
+       "attribution": "Creative Commons",
+       "caption": "Belgian Waffle"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>Sandwich bread can refer to cross-sectionally square, sliced white and wheat bread, which has been described as \"perfectly designed for holding square luncheon meat\".[10] The bread used for preparing finger sandwiches is sometimes referred to as sandwich bread.[10] Pan de molde is a sandwich loaf.[11][12] Some sandwich breads are designed for use in the creation of specific types of sandwiches, such as the submarine sandwich.[13] For barbecuing, use of a high-quality white sandwich bread has been described as suitable for toasting over a fire.[14] Gluten-free sandwich bread may be prepared using gluten-free flour, teff flour.[15][16] and other ingredients.<br/></p><p>In the 1930s in the United States, the term sandwich loaf referred to sliced bread.[10] In contemporary times, U.S. consumers sometimes refer to white bread such as Wonder Bread as sandwich bread and sandwich loaf.[1] Wonder Bread produced and marketed a bread called Wonder Round sandwich bread, which was designed to be used with round-shaped cold cuts and other fillings such as eggs and hamburgers, but it was discontinued due to low consumer demand.[17] American sandwich breads have historically included some fat derived from the use of milk or oil to enrich the bread.</p>"
+     }
+    ]
+   ],
+   [
+    77,
+    "Desserts with Benefits",
+    "desserts-benefits",
+    "0001000200040006",
+    4,
+    true,
+    false,
+    "/home/blog/desserts-benefits/",
+    "blog.blogpage",
+    "2019-03-22T06:31:05.324000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p>Despite its name, it is in fact a cake, and not a pie.[2] The dessert acquired its name when cakes and pies were cooked in the same pans, and the words were used interchangeably.[3] In the latter part of the 19th century, this type of cake was variously called a \"cream pie\", a \"chocolate cream pie\", or a \"custard cake\".[3]</p><p>Owners of the Parker House Hotel in Boston claim that the Boston cream pie was first created at the hotel by Armenian-French chef M. Sanzian in 1856.[4] Called a \"Chocolate Cream Pie\", this cake consisted of two layers of French butter sponge cake filled with crème pâtissière and brushed with a rum syrup, its side coated with crème pâtissière overlain with toasted sliced almonds, and the top coated with chocolate fondant.[5] However, historians dispute this claim to primacy; while this cake may have been served then, there is no specific contemporaneous evidence of it, and custard-filled cake was already popular at that time.[3]</p>"
+     },
+     {
+      "type": "image_block",
+      "value": {
+       "image": 15,
+       "attribution": "Creative Commons",
+       "caption": "Central Bakery"
+      }
+     },
+     {
+      "type": "paragraph_block",
+      "value": "<p>The cake is likely derived from the Washington pie, a two-layer yellow cake filled with jam and topped with confectioner's sugar, for which pastry cream of custard eventually replaced the jam, and a chocolate glaze replaced the confectioner's sugar.[2] Today, the cake is topped with a chocolate glaze (such as ganache) and sometimes powdered sugar or a cherry.</p><p>The name first appeared in the 1872 Methodist Almanac.[3] Another early printed use of the term \"Boston cream pie\" occurred in the Granite Iron Ware Cook Book, printed in 1878.[2] The earliest known recipe of the modern variant was printed in Miss Parloa's Kitchen Companion in 1887 as \"Chocolate Cream Pie\".[2]</p>"
+     }
+    ]
+   ],
+   [
+    70,
+    "Gallery",
+    "gallery",
+    "000100020005",
+    3,
+    true,
+    true,
+    "/home/gallery/",
+    "base.gallerypage",
+    "2019-02-17T07:51:47.230000+00:00",
+    []
+   ],
+   [
+    69,
+    "Contact Us",
+    "contact-us",
+    "000100020006",
+    3,
+    true,
+    true,
+    "/home/contact-us/",
+    "base.formpage",
+    "2019-02-15T16:55:56.085000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<p>We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. </p><p>This form is for demo purposes only - email goes nowhere. Developers:  Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.</p>"
+     }
+    ]
+   ],
+   [
+    76,
+    "About",
+    "about",
+    "000100020007",
+    3,
+    true,
+    true,
+    "/home/about/",
+    "base.standardpage",
+    "2019-03-17T07:03:16.637000+00:00",
+    [
+     {
+      "type": "paragraph_block",
+      "value": "<h2>Welcome to the Wagtail Demo Site!</h2><p>If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django, <i>the framework for perfectionists with deadlines.</i></p><p>What does Wagtail get you that Django alone does not? </p><p></p><ul><li>Focus on content creators/managers, rather than developers (but developer-friendly!)</li><li>\"Page-centric\" content modeling</li><li>Beautiful, modern, intuitive user interface optimized for content people</li><li>Super-powerful hierarchical content management (\"content trees\")</li><li>User- and group-based permissions system attached to content hierarchies</li><li>Flexible image resizing with a ton of image display helpers</li><li>Innovative \"<a href=\"https://torchbox.com/blog/rich-text-fields-and-faster-horses/\">StreamFields</a>\" as an alternative to traditional \"anything goes\" rich text fields</li><li>Intuitive choosers for embedded Pages, Images, Documents and other content</li><li>Native integration with ElasticSearch to help you build powerful search features</li><li>Template tags to help create image renditions, smart links, and to navigate content trees</li></ul><p>If you're new to Wagtail, there are two primary paths to learning:</p><p></p><ul><li>The source code that powers this demo site</li><li>The official <a href=\"https://docs.wagtail.org/en/stable/getting_started/index.html\">tutorial</a></li></ul><p></p><p></p>"
+     }
+    ]
+   ]
+  ]
+ }
+}

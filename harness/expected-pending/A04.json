@@ -1,0 +1,31 @@
+{
+ "id": "A04",
+ "keep": "현재 위치한 섹션 메뉴가 active 로 강조된다",
+ "quirk": null,
+ "checks": {
+  "강조된 메뉴 /": [],
+  "강조된 메뉴 /breads/": [
+   "Breads"
+  ],
+  "강조된 메뉴 /breads/anadama-bread/": [
+   "Breads"
+  ],
+  "강조된 메뉴 /locations/": [
+   "Locations"
+  ],
+  "강조된 메뉴 /blog/": [
+   "Blog"
+  ],
+  "강조된 메뉴 /gallery/": [
+   "Gallery"
+  ],
+  "강조된 메뉴 /contact-us/": [
+   "Contact Us"
+  ],
+  "강조된 메뉴 /about/": [
+   "About"
+  ],
+  "강조된 메뉴 /blog/tags/yeast/": [],
+  "강조된 메뉴 /search/?q=bread": []
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "H01",
+ "keep": "상단 검색창에서 검색하면 결과 화면으로 간다. 폼이 /search 로 가므로 리다이렉트가 정상 동작한다",
+ "quirk": null,
+ "checks": {
+  "검색 폼": [
+   {
+    "action": "/search",
+    "method": "get",
+    "role": "search"
+   }
+  ],
+  "검색 입력칸": [
+   {
+    "name": "q",
+    "type": "text",
+    "placeholder": "Search the site"
+   }
+  ],
+  "슬래시 없는 주소 상태": 301,
+  "슬래시 없는 주소가 가는 곳": "/search/?q=bread",
+  "따라간 뒤 상태": 200,
+  "따라간 뒤 결과 글": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread"
+ }
+}

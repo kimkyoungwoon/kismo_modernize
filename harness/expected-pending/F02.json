@@ -1,0 +1,109 @@
+{
+ "id": "F02",
+ "keep": "매장 상세에 요일별 영업시간이 나온다. 휴무일은 휴무, 시간이 있으면 «여는 시각 - 닫는 시각»",
+ "quirk": null,
+ "checks": {
+  "/locations/akranes/ 영업시간 글": "MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6 p.m. THUR : 9 a.m. - 10 p.m. FRI : 9 a.m. - 6 p.m. SAT : 9 a.m. - 1 p.m. SUN : Closed",
+  "/locations/akranes/ 제목 줄": [
+   [
+    "h1",
+    "Akranes"
+   ],
+   [
+    "h3",
+    "Opening hours"
+   ],
+   [
+    "h3",
+    "Address"
+   ]
+  ],
+  "/locations/new-york/ 영업시간 글": "MON : 8 a.m. - 6 p.m. TUES : 8 a.m. - 8 p.m. WED : 8 a.m. - 8 p.m. THUR : 8 a.m. - 5 p.m. FRI : 8 a.m. - 5 p.m. SAT : Closed SUN : Closed",
+  "/locations/new-york/ 제목 줄": [
+   [
+    "h1",
+    "Hof"
+   ],
+   [
+    "h3",
+    "Opening hours"
+   ],
+   [
+    "h3",
+    "Address"
+   ],
+   [
+    "h3",
+    "Never say no to more"
+   ]
+  ],
+  "/locations/hofn/ 영업시간 글": "MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6 p.m. THUR : 9 a.m. - 10 p.m. FRI : 9 a.m. - 6 p.m. SAT : 9 a.m. - 1 p.m. SUN : Closed",
+  "/locations/hofn/ 제목 줄": [
+   [
+    "h1",
+    "Höfn"
+   ],
+   [
+    "h3",
+    "Opening hours"
+   ],
+   [
+    "h3",
+    "Address"
+   ]
+  ],
+  "/locations/reykjavik/ 영업시간 글": "MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6 p.m. THUR : 9 a.m. - 10 p.m. FRI : 9 a.m. - 6 p.m. SAT : 9 a.m. - 1 p.m. SUN : Closed",
+  "/locations/reykjavik/ 제목 줄": [
+   [
+    "h1",
+    "Reykjavik"
+   ],
+   [
+    "h3",
+    "Opening hours"
+   ],
+   [
+    "h3",
+    "Address"
+   ]
+  ],
+  "/locations/wellington/ 영업시간 글": "MON : 8 a.m. - 6 p.m. TUES : Closed WED : 9 a.m. - 6 p.m. THUR : 9 a.m. - 6 p.m. FRI : 9 a.m. - 6 p.m. SAT : 7 a.m. - 1 p.m. SUN : Closed",
+  "/locations/wellington/ 제목 줄": [
+   [
+    "h1",
+    "Selfoss"
+   ],
+   [
+    "h3",
+    "Opening hours"
+   ],
+   [
+    "h3",
+    "Address"
+   ],
+   [
+    "h3",
+    "An awesome heading"
+   ]
+  ],
+  "/locations/london/ 영업시간 글": "MON : 6 a.m. - 8 p.m. TUES : 5 a.m. - 9 p.m. WED : 8 a.m. - 6 p.m. THUR : 7 a.m. - 7 p.m. FRI : Closed SAT : 7 a.m. - 7 p.m. SUN : 9 a.m. - noon",
+  "/locations/london/ 제목 줄": [
+   [
+    "h1",
+    "Vik"
+   ],
+   [
+    "h3",
+    "Opening hours"
+   ],
+   [
+    "h3",
+    "Address"
+   ],
+   [
+    "h3",
+    "Now with sugar"
+   ]
+  ]
+ }
+}

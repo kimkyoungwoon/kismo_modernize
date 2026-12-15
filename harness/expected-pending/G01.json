@@ -1,0 +1,76 @@
+{
+ "id": "G01",
+ "keep": "선택한 컬렉션의 이미지가 갤러리로 나온다. 컬렉션이 비어 있어도 오류가 나지 않는다",
+ "quirk": "갤러리 템플릿의 반복문 끝에 빈 {{ image.title }} 이 있어 아무것도 안 나온다(화면에는 영향 없음)",
+ "checks": {
+  "제목 줄": [
+   [
+    "h1",
+    "Gallery"
+   ]
+  ],
+  "본문 글": "Gallery Some of our best-baked images, from around the world. Breads 1 Breads 2 Breads 3 Breads 4 Breads 5 Breads 6 Yeast Bedouins Ølandshvedebrød Soda Bread Sandwich Bread",
+  "이미지(가로·세로·alt)": [
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "빈 컬렉션 상태": 200,
+  "빈 컬렉션 본문 글": "Gallery Some of our best-baked images, from around the world.",
+  "빈 컬렉션 이미지": [],
+  "컬렉션 없음 상태": 200,
+  "컬렉션 없음 이미지": []
+ }
+}

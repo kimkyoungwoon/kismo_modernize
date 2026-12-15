@@ -1,0 +1,71 @@
+{
+ "id": "H04",
+ "keep": "10개씩 페이지가 나뉘고 잘못된 ?page= 값은 오류 없이 처리된다",
+ "quirk": null,
+ "checks": {
+  "page=(없음) 결과": [
+   "Quokka loaf 00",
+   "Quokka loaf 01",
+   "Quokka loaf 02",
+   "Quokka loaf 03",
+   "Quokka loaf 04",
+   "Quokka loaf 05",
+   "Quokka loaf 06",
+   "Quokka loaf 07",
+   "Quokka loaf 08",
+   "Quokka loaf 09"
+  ],
+  "page=(없음) 글": "06 Blog post: Quokka loaf 07 Blog post: Quokka loaf 08 Blog post: Quokka loaf 09",
+  "page=1 결과": [
+   "Quokka loaf 00",
+   "Quokka loaf 01",
+   "Quokka loaf 02",
+   "Quokka loaf 03",
+   "Quokka loaf 04",
+   "Quokka loaf 05",
+   "Quokka loaf 06",
+   "Quokka loaf 07",
+   "Quokka loaf 08",
+   "Quokka loaf 09"
+  ],
+  "page=1 글": "06 Blog post: Quokka loaf 07 Blog post: Quokka loaf 08 Blog post: Quokka loaf 09",
+  "page=2 결과": [
+   "Quokka loaf 10",
+   "Quokka loaf 11"
+  ],
+  "page=2 글": "ts You searched for “quokka” Blog post: Quokka loaf 10 Blog post: Quokka loaf 11",
+  "page=3 결과": [
+   "Quokka loaf 10",
+   "Quokka loaf 11"
+  ],
+  "page=3 글": "ts You searched for “quokka” Blog post: Quokka loaf 10 Blog post: Quokka loaf 11",
+  "page=abc 결과": [
+   "Quokka loaf 00",
+   "Quokka loaf 01",
+   "Quokka loaf 02",
+   "Quokka loaf 03",
+   "Quokka loaf 04",
+   "Quokka loaf 05",
+   "Quokka loaf 06",
+   "Quokka loaf 07",
+   "Quokka loaf 08",
+   "Quokka loaf 09"
+  ],
+  "page=abc 글": "06 Blog post: Quokka loaf 07 Blog post: Quokka loaf 08 Blog post: Quokka loaf 09",
+  "page=0 결과": [
+   "Quokka loaf 10",
+   "Quokka loaf 11"
+  ],
+  "page=0 글": "ts You searched for “quokka” Blog post: Quokka loaf 10 Blog post: Quokka loaf 11",
+  "page=-1 결과": [
+   "Quokka loaf 10",
+   "Quokka loaf 11"
+  ],
+  "page=-1 글": "ts You searched for “quokka” Blog post: Quokka loaf 10 Blog post: Quokka loaf 11",
+  "page=99 결과": [
+   "Quokka loaf 10",
+   "Quokka loaf 11"
+  ],
+  "page=99 글": "ts You searched for “quokka” Blog post: Quokka loaf 10 Blog post: Quokka loaf 11"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "I04",
+ "keep": "제출 내용이 DB에 저장되고 설정된 주소로 이메일이 발송된다",
+ "quirk": null,
+ "checks": {
+  "제출 전 저장 수": 1,
+  "제출 뒤 저장 수": 2,
+  "저장된 내용": {
+   "subject": "Hello bakery",
+   "your_name": "Tester Kim",
+   "your_email": "tester@example.com",
+   "purpose": "Feedback",
+   "body": "Nice bread."
+  },
+  "저장된 페이지": "Contact Us",
+  "메일 수": 1,
+  "메일 받는 사람": [
+   "us@example.com"
+  ],
+  "메일 제목": "Contact message from Wagtail Demo site",
+  "메일 보낸 사람": "you@example.com",
+  "메일 본문": "Subject: Hello bakery\nYour Name: Tester Kim\nYour Email: tester@example.com\nPurpose: Feedback\nBody: Nice bread."
+ }
+}

@@ -1,0 +1,593 @@
+{
+ "id": "J04",
+ "keep": "/api/v2/images/ 와 /api/v2/documents/ 두 엔드포인트도 동작한다. 이미지의 download_url 이 유효하다",
+ "quirk": null,
+ "checks": {
+  "이미지 목록 첫 쪽": {
+   "meta": {
+    "total_count": 37
+   },
+   "items": [
+    {
+     "id": 8,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+      "tags": [],
+      "download_url": "/media/original_images/roberta_johnson.jpeg"
+     },
+     "title": "Roberta Johnson"
+    },
+    {
+     "id": 9,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+      "tags": [],
+      "download_url": "/media/original_images/breads1.jpg"
+     },
+     "title": "Breads 1"
+    },
+    {
+     "id": 10,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/10/",
+      "tags": [],
+      "download_url": "/media/original_images/breads2.jpg"
+     },
+     "title": "Breads 2"
+    },
+    {
+     "id": 11,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/11/",
+      "tags": [],
+      "download_url": "/media/original_images/breads3.jpg"
+     },
+     "title": "Breads 3"
+    },
+    {
+     "id": 12,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/12/",
+      "tags": [],
+      "download_url": "/media/original_images/breads4.jpg"
+     },
+     "title": "Breads 4"
+    },
+    {
+     "id": 14,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/14/",
+      "tags": [],
+      "download_url": "/media/original_images/bread5.jpg"
+     },
+     "title": "Breads 5"
+    },
+    {
+     "id": 15,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/15/",
+      "tags": [],
+      "download_url": "/media/original_images/bread6.jpg"
+     },
+     "title": "Breads 6"
+    },
+    {
+     "id": 21,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/21/",
+      "tags": [],
+      "download_url": "/media/original_images/yeast.jpg"
+     },
+     "title": "Yeast"
+    },
+    {
+     "id": 22,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/22/",
+      "tags": [],
+      "download_url": "/media/original_images/Bedouins_making_bread.jpg"
+     },
+     "title": "Bedouins"
+    },
+    {
+     "id": 23,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/23/",
+      "tags": [],
+      "download_url": "/media/original_images/Olandshvedebrod_6082070226.jpg"
+     },
+     "title": "Ølandshvedebrød"
+    },
+    {
+     "id": 24,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/24/",
+      "tags": [],
+      "download_url": "/media/original_images/soda_bread.jpg"
+     },
+     "title": "Soda Bread"
+    },
+    {
+     "id": 25,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/25/",
+      "tags": [],
+      "download_url": "/media/original_images/sliced.jpg"
+     },
+     "title": "Sandwich Bread"
+    },
+    {
+     "id": 26,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/26/",
+      "tags": [],
+      "download_url": "/media/original_images/Anadama_bread_1.jpg"
+     },
+     "title": "Anadama_bread"
+    },
+    {
+     "id": 28,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/28/",
+      "tags": [],
+      "download_url": "/media/original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG"
+     },
+     "title": "Appam"
+    },
+    {
+     "id": 29,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/29/",
+      "tags": [],
+      "download_url": "/media/original_images/Arepa_asada.JPG"
+     },
+     "title": "Arepa"
+    },
+    {
+     "id": 30,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/30/",
+      "tags": [],
+      "download_url": "/media/original_images/Bagel.jpg"
+     },
+     "title": "Bagel"
+    },
+    {
+     "id": 31,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/31/",
+      "tags": [],
+      "download_url": "/media/original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg"
+     },
+     "title": "Baguette"
+    },
+    {
+     "id": 32,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/32/",
+      "tags": [],
+      "download_url": "/media/original_images/Bammies.jpg"
+     },
+     "title": "Bammies"
+    },
+    {
+     "id": 33,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/33/",
+      "tags": [],
+      "download_url": "/media/original_images/Bazin.jpg"
+     },
+     "title": "Bazin"
+    },
+    {
+     "id": 34,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/34/",
+      "tags": [],
+      "download_url": "/media/original_images/Bean-jam-bunanpankatori-cityjapan.JPG"
+     },
+     "title": "Bunanpankatori"
+    }
+   ]
+  },
+  "이미지 전체 id · 제목": [
+   [
+    8,
+    "Roberta Johnson"
+   ],
+   [
+    9,
+    "Breads 1"
+   ],
+   [
+    10,
+    "Breads 2"
+   ],
+   [
+    11,
+    "Breads 3"
+   ],
+   [
+    12,
+    "Breads 4"
+   ],
+   [
+    14,
+    "Breads 5"
+   ],
+   [
+    15,
+    "Breads 6"
+   ],
+   [
+    21,
+    "Yeast"
+   ],
+   [
+    22,
+    "Bedouins"
+   ],
+   [
+    23,
+    "Ølandshvedebrød"
+   ],
+   [
+    24,
+    "Soda Bread"
+   ],
+   [
+    25,
+    "Sandwich Bread"
+   ],
+   [
+    26,
+    "Anadama_bread"
+   ],
+   [
+    28,
+    "Appam"
+   ],
+   [
+    29,
+    "Arepa"
+   ],
+   [
+    30,
+    "Bagel"
+   ],
+   [
+    31,
+    "Baguette"
+   ],
+   [
+    32,
+    "Bammies"
+   ],
+   [
+    33,
+    "Bazin"
+   ],
+   [
+    34,
+    "Bunanpankatori"
+   ],
+   [
+    35,
+    "Belgian Waffle"
+   ],
+   [
+    36,
+    "Afghan Bolani"
+   ],
+   [
+    37,
+    "Misc Breads"
+   ],
+   [
+    39,
+    "Rye Bread"
+   ],
+   [
+    40,
+    "Bhakri"
+   ],
+   [
+    41,
+    "Sprint Crew"
+   ],
+   [
+    42,
+    "Baking Soda"
+   ],
+   [
+    43,
+    "Boston Cream Pie"
+   ],
+   [
+    44,
+    "Image by Ævar Guðmundsson"
+   ],
+   [
+    45,
+    "Image by Sverrir Thorolfsson"
+   ],
+   [
+    46,
+    "Glacier descending near Hof"
+   ],
+   [
+    47,
+    "Old buildings above Vik"
+   ],
+   [
+    48,
+    "Höfn from above"
+   ],
+   [
+    49,
+    "Akranes"
+   ],
+   [
+    51,
+    "Muddy Waters"
+   ],
+   [
+    52,
+    "Olivia Ava"
+   ],
+   [
+    53,
+    "Lightnin' Hopkins"
+   ]
+  ],
+  "이미지 상세": {
+   "id": 8,
+   "meta": {
+    "type": "wagtailimages.Image",
+    "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+    "tags": [],
+    "download_url": "/media/original_images/roberta_johnson.jpeg"
+   },
+   "title": "Roberta Johnson",
+   "width": 300,
+   "height": 282
+  },
+  "download_url 과 파일이 있는가": {
+   "8": [
+    "/media/original_images/roberta_johnson.jpeg",
+    true
+   ],
+   "9": [
+    "/media/original_images/breads1.jpg",
+    true
+   ],
+   "10": [
+    "/media/original_images/breads2.jpg",
+    true
+   ],
+   "11": [
+    "/media/original_images/breads3.jpg",
+    true
+   ],
+   "12": [
+    "/media/original_images/breads4.jpg",
+    true
+   ],
+   "14": [
+    "/media/original_images/bread5.jpg",
+    true
+   ],
+   "15": [
+    "/media/original_images/bread6.jpg",
+    true
+   ],
+   "21": [
+    "/media/original_images/yeast.jpg",
+    true
+   ],
+   "22": [
+    "/media/original_images/Bedouins_making_bread.jpg",
+    true
+   ],
+   "23": [
+    "/media/original_images/Olandshvedebrod_6082070226.jpg",
+    true
+   ],
+   "24": [
+    "/media/original_images/soda_bread.jpg",
+    true
+   ],
+   "25": [
+    "/media/original_images/sliced.jpg",
+    true
+   ],
+   "26": [
+    "/media/original_images/Anadama_bread_1.jpg",
+    true
+   ],
+   "28": [
+    "/media/original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG",
+    true
+   ],
+   "29": [
+    "/media/original_images/Arepa_asada.JPG",
+    true
+   ],
+   "30": [
+    "/media/original_images/Bagel.jpg",
+    true
+   ],
+   "31": [
+    "/media/original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg",
+    true
+   ],
+   "32": [
+    "/media/original_images/Bammies.jpg",
+    true
+   ],
+   "33": [
+    "/media/original_images/Bazin.jpg",
+    true
+   ],
+   "34": [
+    "/media/original_images/Bean-jam-bunanpankatori-cityjapan.JPG",
+    true
+   ],
+   "35": [
+    "/media/original_images/Belgische_waffeln.jpg",
+    true
+   ],
+   "36": [
+    "/media/original_images/Bolani_Afghan_bread_01.jpg",
+    true
+   ],
+   "37": [
+    "/media/original_images/Breads_1.jpg",
+    true
+   ],
+   "39": [
+    "/media/original_images/Sourdough_rye_with_walnuts.jpg",
+    true
+   ],
+   "40": [
+    "/media/original_images/Bhakri_1.jpg",
+    true
+   ],
+   "41": [
+    "/media/original_images/sprint_crew.jpg",
+    true
+   ],
+   "42": [
+    "/media/original_images/bakingsoda.jpg",
+    true
+   ],
+   "43": [
+    "/media/original_images/bostoncream.jpg",
+    true
+   ],
+   "44": [
+    "/media/original_images/aevar-gudmundsson-selfoss.jpg",
+    true
+   ],
+   "45": [
+    "/media/original_images/reykjavik-sverrir-thorolfsson.jpg",
+    true
+   ],
+   "46": [
+    "/media/original_images/hof-cornell-university-filter.jpg",
+    true
+   ],
+   "47": [
+    "/media/original_images/vik.jpg",
+    true
+   ],
+   "48": [
+    "/media/original_images/Hofn.jpg",
+    true
+   ],
+   "49": [
+    "/media/original_images/Akranes.jpg",
+    true
+   ],
+   "51": [
+    "/media/original_images/muddy_waters_hUPkmSW.jpg",
+    true
+   ],
+   "52": [
+    "/media/original_images/olivia_ava.jpeg",
+    true
+   ],
+   "53": [
+    "/media/original_images/lightnin_hopkins.jpg",
+    true
+   ]
+  },
+  "이미지 필드 지정": {
+   "상태": 200,
+   "형식": "application/json",
+   "본문": {
+    "meta": {
+     "total_count": 37
+    },
+    "items": [
+     {
+      "id": 8,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+       "tags": [],
+       "download_url": "/media/original_images/roberta_johnson.jpeg"
+      },
+      "title": "Roberta Johnson",
+      "width": 300,
+      "height": 282
+     },
+     {
+      "id": 9,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+       "tags": [],
+       "download_url": "/media/original_images/breads1.jpg"
+      },
+      "title": "Breads 1",
+      "width": 1080,
+      "height": 831
+     },
+     {
+      "id": 10,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/10/",
+       "tags": [],
+       "download_url": "/media/original_images/breads2.jpg"
+      },
+      "title": "Breads 2",
+      "width": 1080,
+      "height": 1151
+     }
+    ]
+   }
+  },
+  "문서 목록": {
+   "상태": 200,
+   "형식": "application/json",
+   "본문": {
+    "meta": {
+     "total_count": 0
+    },
+    "items": []
+   }
+  },
+  "문서 필드 지정": {
+   "상태": 200,
+   "형식": "application/json",
+   "본문": {
+    "meta": {
+     "total_count": 0
+    },
+    "items": []
+   }
+  }
+ }
+}

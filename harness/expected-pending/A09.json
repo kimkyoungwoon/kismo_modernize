@@ -1,0 +1,44 @@
+{
+ "id": "A09",
+ "keep": "없는 주소는 404 화면, 서버 오류는 500 화면이 나온다",
+ "quirk": "500 은 위도·경도가 깨진 매장 페이지로 일으킨다(원본이 그 값을 그대로 쪼개다 오류가 난다)",
+ "checks": {
+  "404 상태": 404,
+  "404 탭 제목": "Wagtail demo bakery",
+  "404 본문": "Page not found Sorry, this page could not be found.",
+  "404 메뉴": [
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ]
+  ],
+  "500 상태": 500,
+  "500 글": "Internal server error Internal server error Sorry, there seems to be an error. Please try again soon."
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "id": "D06",
+ "keep": "글이 없으면 «Oh, snap…» 안내 문구가 나온다",
+ "quirk": null,
+ "checks": {
+  "본문 글": "Blog Welcome to our blog Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry.",
+  "태그 링크": [],
+  "글이 없을 때 태그 화면 글": "Viewing all blog posts by yeast Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry."
+ }
+}

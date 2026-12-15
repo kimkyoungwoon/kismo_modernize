@@ -1,0 +1,134 @@
+{
+ "id": "B04",
+ "keep": "추천 섹션 1, 2, 3이 각각 제목과 하위 페이지 카드로 나온다(최대 4개, 3개, 6개)",
+ "quirk": null,
+ "checks": {
+  "섹션 제목": [
+   [
+    "h2",
+    "Breads"
+   ],
+   [
+    "h2",
+    "Locations"
+   ],
+   [
+    "h2",
+    "Blog"
+   ]
+  ],
+  "/breads/ 카드 글": [
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa"
+  ],
+  "/breads/ 카드 링크": [
+   [
+    "",
+    "/breads/anadama-bread/"
+   ],
+   [
+    "Anadama",
+    "/breads/anadama-bread/"
+   ],
+   [
+    "",
+    "/breads/anpan/"
+   ],
+   [
+    "Anpan",
+    "/breads/anpan/"
+   ],
+   [
+    "",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Appam",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "",
+    "/breads/arepa/"
+   ],
+   [
+    "Arepa",
+    "/breads/arepa/"
+   ]
+  ],
+  "/locations/ 카드 글": [
+   "Hof",
+   "Reykjavik",
+   "Vik"
+  ],
+  "/locations/ 카드 링크": [
+   [
+    "",
+    "/locations/new-york/"
+   ],
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "",
+    "/locations/london/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ]
+  ],
+  "/blog/ 카드 글": [
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ],
+  "/blog/ 카드 링크": [
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/"
+   ]
+  ],
+  "블로그 글 8개일 때 카드 글": [
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ]
+ }
+}

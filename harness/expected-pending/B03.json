@@ -1,0 +1,14 @@
+{
+ "id": "B03",
+ "keep": "프로모 영역에 이미지, 제목, 본문이 나온다",
+ "quirk": null,
+ "checks": {
+  "프로모 제목 줄": [
+   [
+    "h3",
+    "Our most excellent bread"
+   ]
+  ],
+  "프로모 글": "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby. Breads"
+ }
+}

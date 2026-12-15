@@ -1,0 +1,13 @@
+{
+ "id": "B01",
+ "keep": "히어로 영역에 배경 이미지, 제목, 소개 문구, CTA 문구가 나온다",
+ "quirk": "배경 이미지는 CSS background 라서 글 · 링크로는 보이지 않는다. 제목 · 소개 · CTA 글자만 지킨다",
+ "checks": {
+  "홈 제목": [
+   "h1",
+   "Welcome to the Wagtail Bakery!"
+  ],
+  "히어로 글": "Welcome to the Wagtail Bakery! A sample site designed to demonstrate the capabilities of the Wagtail Content Management System. Learn more about Wagtail",
+  "탭 제목": "Wagtail demo bakery Home"
+ }
+}

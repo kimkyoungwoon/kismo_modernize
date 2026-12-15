@@ -1,0 +1,64 @@
+{
+ "id": "A06",
+ "keep": "브레드크럼이 홈을 제외한 하위 페이지에서 조상 경로로 표시된다",
+ "quirk": null,
+ "checks": {
+  "/ 링크": [],
+  "/ 글": "",
+  "/breads/ 링크": [
+   [
+    "Home",
+    "/"
+   ]
+  ],
+  "/breads/ 글": "Home Breads",
+  "/breads/anadama-bread/ 링크": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Breads",
+    "/breads/"
+   ]
+  ],
+  "/breads/anadama-bread/ 글": "Home Breads Anadama",
+  "/locations/ 링크": [
+   [
+    "Home",
+    "/"
+   ]
+  ],
+  "/locations/ 글": "Home Locations",
+  "/blog/ 링크": [
+   [
+    "Home",
+    "/"
+   ]
+  ],
+  "/blog/ 글": "Home Blog",
+  "/gallery/ 링크": [
+   [
+    "Home",
+    "/"
+   ]
+  ],
+  "/gallery/ 글": "Home Gallery",
+  "/contact-us/ 링크": [
+   [
+    "Home",
+    "/"
+   ]
+  ],
+  "/contact-us/ 글": "Home Contact Us",
+  "/about/ 링크": [
+   [
+    "Home",
+    "/"
+   ]
+  ],
+  "/about/ 글": "Home About",
+  "/blog/tags/yeast/ 링크": [],
+  "/blog/tags/yeast/ 글": ""
+ }
+}

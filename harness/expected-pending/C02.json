@@ -1,0 +1,49 @@
+{
+ "id": "C02",
+ "keep": "본문 블록 5종이 기존과 같은 모양으로 나온다",
+ "quirk": "제목 블록의 크기를 비워 두면 제목이 통째로 나오지 않는다(원본 템플릿의 if/elif 에 else 가 없다)",
+ "checks": {
+  "제목 줄": [
+   [
+    "h1",
+    "All blocks"
+   ],
+   [
+    "h2",
+    "Heading two"
+   ],
+   [
+    "h3",
+    "Heading three"
+   ],
+   [
+    "h4",
+    "Heading four"
+   ]
+  ],
+  "본문 글": "All blocks Heading two Heading three Heading four Plain bold and italic paragraph. Cap text - Attr text Quote text here Mary Berry",
+  "본문 서식 태그": [
+   "b",
+   "blockquote",
+   "div",
+   "figcaption",
+   "figure",
+   "footer",
+   "h1",
+   "h2",
+   "h3",
+   "h4",
+   "i",
+   "iframe",
+   "img",
+   "p"
+  ],
+  "이미지(가로·세로·alt)": [
+   [
+    "282",
+    "282",
+    "Roberta Johnson"
+   ]
+  ]
+ }
+}

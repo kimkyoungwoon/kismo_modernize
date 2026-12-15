@@ -1,0 +1,25 @@
+{
+ "id": "A05",
+ "keep": "좁은 화면에서 ☰ 단추를 누르면 메뉴가 펼쳐지고 다시 누르면 접힌다",
+ "quirk": "누르는 동작 자체는 브라우저 JS 라서 이 테스트가 잡지 못한다. 단추 · 대상 메뉴 · JS 파일만 지킨다",
+ "checks": {
+  "단추": [
+   {
+    "type": "button",
+    "class": "navbar-toggle collapsed",
+    "data-toggle": "collapse",
+    "data-target": "#main-navigation",
+    "aria-label": "Mobile menu",
+    "aria-expanded": "false"
+   }
+  ],
+  "접히는 메뉴가 있다": true,
+  "스크립트": {
+   "/static/js/jquery-1.12.4.min.js": "668b046d12db350ccba6728890476b3efee53b2f42dbb84743e5e9f1ae0cc404",
+   "/static/js/bootstrap.min.js": "53964478a7c634e8dad34ecc303dd8048d00dce4993906de1bacf67f663486ef"
+  },
+  "읽는 사람용 글": [
+   "Toggle navigation"
+  ]
+ }
+}

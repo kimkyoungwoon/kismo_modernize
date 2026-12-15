@@ -1,0 +1,293 @@
+{
+ "id": "A08",
+ "keep": "이미지가 지정된 크기와 크롭(fill-…)으로 깨짐 없이 렌더링된다",
+ "quirk": null,
+ "checks": {
+  "/ 이미지(가로·세로·alt)": [
+   [
+    "200",
+    "200",
+    "Misc Breads"
+   ],
+   [
+    "180",
+    "140",
+    "Anadama_bread"
+   ],
+   [
+    "180",
+    "140",
+    "Bunanpankatori"
+   ],
+   [
+    "180",
+    "140",
+    "Appam"
+   ],
+   [
+    "180",
+    "140",
+    "Arepa"
+   ],
+   [
+    "430",
+    "210",
+    "Glacier descending near Hof"
+   ],
+   [
+    "430",
+    "210",
+    "Image by Sverrir Thorolfsson"
+   ],
+   [
+    "430",
+    "210",
+    "Old buildings above Vik"
+   ],
+   [
+    "430",
+    "254",
+    "Yeast"
+   ],
+   [
+    "430",
+    "254",
+    "Bedouins"
+   ],
+   [
+    "430",
+    "254",
+    "Ølandshvedebrød"
+   ],
+   [
+    "430",
+    "254",
+    "Baking Soda"
+   ],
+   [
+    "430",
+    "254",
+    "Sandwich Bread"
+   ],
+   [
+    "430",
+    "254",
+    "Boston Cream Pie"
+   ]
+  ],
+  "/blog/ 이미지(가로·세로·alt)": [
+   [
+    "850",
+    "450",
+    "Ølandshvedebrød"
+   ],
+   [
+    "850",
+    "450",
+    "Boston Cream Pie"
+   ],
+   [
+    "850",
+    "450",
+    "Bedouins"
+   ],
+   [
+    "850",
+    "450",
+    "Baking Soda"
+   ],
+   [
+    "850",
+    "450",
+    "Sandwich Bread"
+   ],
+   [
+    "850",
+    "450",
+    "Yeast"
+   ]
+  ],
+  "/breads/ 이미지(가로·세로·alt)": [
+   [
+    "180",
+    "180",
+    "Afghan Bolani"
+   ],
+   [
+    "180",
+    "180",
+    "Rye Bread"
+   ],
+   [
+    "180",
+    "180",
+    "Bhakri"
+   ],
+   [
+    "180",
+    "180",
+    "Bazin"
+   ],
+   [
+    "180",
+    "180",
+    "Bammies"
+   ],
+   [
+    "180",
+    "180",
+    "Baguette"
+   ],
+   [
+    "180",
+    "180",
+    "Bagel"
+   ],
+   [
+    "180",
+    "180",
+    "Arepa"
+   ],
+   [
+    "180",
+    "180",
+    "Appam"
+   ],
+   [
+    "180",
+    "180",
+    "Bunanpankatori"
+   ],
+   [
+    "180",
+    "180",
+    "Anadama_bread"
+   ]
+  ],
+  "/locations/ 이미지(가로·세로·alt)": [
+   [
+    "660",
+    "270",
+    "Akranes"
+   ],
+   [
+    "660",
+    "270",
+    "Glacier descending near Hof"
+   ],
+   [
+    "660",
+    "270",
+    "Höfn from above"
+   ],
+   [
+    "660",
+    "270",
+    "Image by Sverrir Thorolfsson"
+   ],
+   [
+    "660",
+    "270",
+    "Image by Ævar Guðmundsson"
+   ],
+   [
+    "660",
+    "270",
+    "Old buildings above Vik"
+   ]
+  ],
+  "/gallery/ 이미지(가로·세로·alt)": [
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "/about/ 이미지(가로·세로·alt)": [
+   [
+    "500",
+    "375",
+    "Sprint Crew"
+   ]
+  ],
+  "/breads/bolani/ 이미지(가로·세로·alt)": [
+   [
+    "500",
+    "375",
+    "Afghan Bolani"
+   ],
+   [
+    "500",
+    "375",
+    "Afghan Bolani"
+   ]
+  ],
+  "/blog/icelandic-baking/ 이미지(가로·세로·alt)": [
+   [
+    "50",
+    "50",
+    "Lightnin' Hopkins"
+   ],
+   [
+    "600",
+    "600",
+    "Baking Soda"
+   ],
+   [
+    "600",
+    "600",
+    "Breads 5"
+   ]
+  ]
+ }
+}

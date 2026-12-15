@@ -1,0 +1,18 @@
+{
+ "id": "I03",
+ "keep": "정상 제출하면 감사 화면(관리자가 입력한 감사 문구)이 나온다",
+ "quirk": null,
+ "checks": {
+  "상태": 200,
+  "이동 주소": null,
+  "감사 문구": "Contact Us Thanks! We've received your message and will get back to you shortly.",
+  "탭 제목": "Wagtail demo bakery Contact Us",
+  "제목 줄": [
+   [
+    "h1",
+    "Contact Us"
+   ]
+  ],
+  "감사 화면에 폼이 남아 있나": []
+ }
+}

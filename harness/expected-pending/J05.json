@@ -1,0 +1,38 @@
+{
+ "id": "J05",
+ "keep": "없는 id 는 404 JSON 으로 응답한다",
+ "quirk": null,
+ "checks": {
+  "/api/v2/pages/999999/": {
+   "상태": 404,
+   "형식": "application/json",
+   "본문": {
+    "message": "No Page matches the given query."
+   }
+  },
+  "/api/v2/images/999999/": {
+   "상태": 404,
+   "형식": "application/json",
+   "본문": {
+    "message": "No Image matches the given query."
+   }
+  },
+  "/api/v2/documents/999999/": {
+   "상태": 404,
+   "형식": "application/json",
+   "본문": {
+    "message": "No Document matches the given query."
+   }
+  },
+  "/api/v2/pages/abc/": {
+   "상태": 404,
+   "형식": "text/html; charset=utf-8",
+   "본문": "The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Page not found Sorry, this page could not be found. Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  },
+  "/api/v2/nope/": {
+   "상태": 404,
+   "형식": "text/html; charset=utf-8",
+   "본문": "The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Page not found Sorry, this page could not be found. Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  }
+ }
+}

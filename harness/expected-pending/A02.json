@@ -1,0 +1,76 @@
+{
+ "id": "A02",
+ "keep": "상단 메뉴에 in_menu 로 설정된 공개 페이지만 노출된다",
+ "quirk": null,
+ "checks": {
+  "예제 데이터의 메뉴": [
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ]
+  ],
+  "공개·메뉴 표시 페이지만 더해진 메뉴": [
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Shown promo",
+    "/shown-promo/",
+    false
+   ]
+  ]
+ }
+}

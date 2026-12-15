@@ -1,0 +1,96 @@
+{
+ "id": "A07",
+ "keep": "푸터 문구는 DB의 FooterText 내용이 서식 그대로 나온다",
+ "quirk": null,
+ "checks": {
+  "/ 푸터 글": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+  "/ 푸터 링크": [
+   [
+    "",
+    "https://github.com/wagtail/wagtail"
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms"
+   ],
+   [
+    "",
+    "https://wagtail.org/"
+   ]
+  ],
+  "/ 푸터 서식 태그": [
+   "a",
+   "b",
+   "br",
+   "div",
+   "i",
+   "li",
+   "p",
+   "span",
+   "ul"
+  ],
+  "/about/ 푸터 글": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+  "/about/ 푸터 링크": [
+   [
+    "",
+    "https://github.com/wagtail/wagtail"
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms"
+   ],
+   [
+    "",
+    "https://wagtail.org/"
+   ]
+  ],
+  "/about/ 푸터 서식 태그": [
+   "a",
+   "b",
+   "br",
+   "div",
+   "i",
+   "li",
+   "p",
+   "span",
+   "ul"
+  ],
+  "/blog/ 푸터 글": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+  "/blog/ 푸터 링크": [
+   [
+    "",
+    "https://github.com/wagtail/wagtail"
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms"
+   ],
+   [
+    "",
+    "https://wagtail.org/"
+   ]
+  ],
+  "/blog/ 푸터 서식 태그": [
+   "a",
+   "b",
+   "br",
+   "div",
+   "i",
+   "li",
+   "p",
+   "span",
+   "ul"
+  ],
+  "바꾼 문구": "New bold and italic line",
+  "바꾼 문구 서식 태그": [
+   "a",
+   "b",
+   "div",
+   "i",
+   "li",
+   "p",
+   "span",
+   "ul"
+  ]
+ }
+}

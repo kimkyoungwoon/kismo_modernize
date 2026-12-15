@@ -1,0 +1,237 @@
+{
+ "id": "H02",
+ "keep": "검색하면 맞는 글 · 빵 · 매장이 나오고 «Blog post: / Location: / Bread» 라벨과 링크가 붙는다. 매장은 주소로도, 글 · 빵 · 매장은 본문으로도 검색된다",
+ "quirk": null,
+ "checks": {
+  "bread 결과 링크": [
+   [
+    "Bagel",
+    "/breads/bagel/"
+   ],
+   [
+    "Black bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ],
+  "bread 결과 글": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+  "bread 탭 제목": "Wagtail demo bakery",
+  "Bread 결과 링크": [
+   [
+    "Bagel",
+    "/breads/bagel/"
+   ],
+   [
+    "Black bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ],
+  "Bread 결과 글": "Search results You searched for “Bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+  "Bread 탭 제목": "Wagtail demo bakery",
+  "yeast 결과 링크": [
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ]
+  ],
+  "yeast 결과 글": "Search results You searched for “yeast” Blog post: Tracking Wild Yeast",
+  "yeast 탭 제목": "Wagtail demo bakery",
+  "Reykjavik 결과 링크": [
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ]
+  ],
+  "Reykjavik 결과 글": "Search results You searched for “Reykjavik” Location: Reykjavik",
+  "Reykjavik 탭 제목": "Wagtail demo bakery",
+  "Laugavegur 결과 링크": [
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ]
+  ],
+  "Laugavegur 결과 글": "Search results You searched for “Laugavegur” Location: Reykjavik",
+  "Laugavegur 탭 제목": "Wagtail demo bakery",
+  "Iceland 결과 링크": [
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ],
+   [
+    "Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ]
+  ],
+  "Iceland 결과 글": "Search results You searched for “Iceland” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: The Great Icelandic Baking Show",
+  "Iceland 탭 제목": "Wagtail demo bakery",
+  "soda 결과 링크": [
+   [
+    "Bammy",
+    "/breads/bammy/"
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ]
+  ],
+  "soda 결과 글": "Search results You searched for “soda” Bread Bammy Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+  "soda 탭 제목": "Wagtail demo bakery",
+  "sandwich 결과 링크": [
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ],
+  "sandwich 결과 글": "Search results You searched for “sandwich” Blog post: The Great Icelandic Baking Show Blog post: The Greatest Thing Since Sliced Bread",
+  "sandwich 탭 제목": "Wagtail demo bakery",
+  "Anadama 결과 링크": [
+   [
+    "Anadama",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "Anadama 결과 글": "Search results You searched for “Anadama” Bread Anadama",
+  "Anadama 탭 제목": "Wagtail demo bakery",
+  "flatbread 결과 링크": [],
+  "flatbread 결과 글": "Search results No results found",
+  "flatbread 탭 제목": "Wagtail demo bakery",
+  "cake 결과 링크": [
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ],
+   [
+    "Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/"
+   ]
+  ],
+  "cake 결과 글": "Search results You searched for “cake” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: The Greatest Thing Since Sliced Bread Blog post: Desserts with Benefits",
+  "cake 탭 제목": "Wagtail demo bakery",
+  "the 결과 링크": [
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/"
+   ]
+  ],
+  "the 결과 글": "Search results You searched for “the” Blog post: Tracking Wild Yeast Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread Blog post: Desserts with Benefits",
+  "the 탭 제목": "Wagtail demo bakery",
+  "wild yeast 결과 링크": [
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ]
+  ],
+  "wild yeast 결과 글": "Search results You searched for “wild yeast” Blog post: Tracking Wild Yeast",
+  "wild yeast 탭 제목": "Wagtail demo bakery",
+  "bread yeast 결과 링크": [],
+  "bread yeast 결과 글": "Search results No results found",
+  "bread yeast 탭 제목": "Wagtail demo bakery"
+ }
+}

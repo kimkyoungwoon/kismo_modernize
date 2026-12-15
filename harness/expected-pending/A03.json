@@ -1,0 +1,56 @@
+{
+ "id": "A03",
+ "keep": "하위 메뉴가 있는 항목은 드롭다운이 열린다",
+ "quirk": "드롭다운 여는 단추(caret)가 링크 안에 중첩된 링크(href 없음)로 나온다",
+ "checks": {
+  "하위 메뉴가 붙은 메뉴": [
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "",
+    null,
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Our team",
+    "/about/our-team/",
+    false
+   ]
+  ],
+  "메뉴 글": "Breads Locations Blog Gallery Contact Us About Our team",
+  "메뉴에 쓰는 태그": [
+   "a",
+   "li",
+   "span",
+   "ul"
+  ]
+ }
+}
